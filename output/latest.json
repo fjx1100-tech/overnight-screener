@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "code": "002111",
+    "name": "威海广泰",
+    "price": 7.59,
+    "change_pct": 4.55,
+    "turnover": 5.65,
+    "mcap": 40.37963885,
+    "vol_ratio": 2.6,
+    "score": 8,
+    "ma_bull": false,
+    "fib_pos": "<0.382",
+    "macd_golden": true
+  },
+  {
+    "code": "603009",
+    "name": "北特科技",
+    "price": 58.88,
+    "change_pct": 4.03,
+    "turnover": 7.11,
+    "mcap": 203.95432307,
+    "vol_ratio": 1.54,
+    "score": 7,
+    "ma_bull": false,
+    "fib_pos": ">0.618",
+    "macd_golden": false
+  }
+]
