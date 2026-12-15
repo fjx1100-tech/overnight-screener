@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "code": "600223",
+    "name": "福瑞达",
+    "price": 6.43,
+    "change_pct": 4.89,
+    "turnover": 7.55,
+    "mcap": 65.36537223,
+    "vol_ratio": 15.67,
+    "score": 8,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": true
+  },
+  {
+    "code": "603915",
+    "name": "国茂股份",
+    "price": 18.44,
+    "change_pct": 4.77,
+    "turnover": 5.61,
+    "mcap": 123.15752931,
+    "vol_ratio": 6.27,
+    "score": 7,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": true
+  },
+  {
+    "code": "603809",
+    "name": "豪能股份",
+    "price": 9.54,
+    "change_pct": 4.95,
+    "turnover": 6.78,
+    "mcap": 87.79555219,
+    "vol_ratio": 10.7,
+    "score": 5,
+    "ma_bull": false,
+    "fib_pos": ">0.618",
+    "macd_golden": false
+  }
+]
