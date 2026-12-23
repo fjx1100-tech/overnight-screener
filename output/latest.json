@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "code": "600843",
+    "name": "上工申贝",
+    "price": 6.77,
+    "change_pct": 4.96,
+    "turnover": 7.74,
+    "mcap": 48.2813707,
+    "vol_ratio": 7.28,
+    "score": 10,
+    "ma_bull": false,
+    "fib_pos": "0.5-0.618",
+    "macd_golden": true
+  },
+  {
+    "code": "001369",
+    "name": "双欣材料",
+    "price": 9.89,
+    "change_pct": 4.55,
+    "turnover": 7.52,
+    "mcap": 113.4383,
+    "vol_ratio": 5.98,
+    "score": 10,
+    "ma_bull": false,
+    "fib_pos": "0.382-0.5",
+    "macd_golden": true
+  },
+  {
+    "code": "603196",
+    "name": "璞源材料",
+    "price": 17.13,
+    "change_pct": 4.51,
+    "turnover": 7.51,
+    "mcap": 71.72115847,
+    "vol_ratio": 1.91,
+    "score": 10,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": true
+  },
+  {
+    "code": "600626",
+    "name": "申达股份",
+    "price": 4.07,
+    "change_pct": 4.36,
+    "turnover": 4.41,
+    "mcap": 53.75430795,
+    "vol_ratio": 2.67,
+    "score": 10,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": false
+  },
+  {
+    "code": "603103",
+    "name": "横店影视",
+    "price": 18.87,
+    "change_pct": 4.78,
+    "turnover": 4.59,
+    "mcap": 119.67354,
+    "vol_ratio": 1.84,
+    "score": 9,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": false
+  },
+  {
+    "code": "603078",
+    "name": "江化微",
+    "price": 26.0,
+    "change_pct": 4.33,
+    "turnover": 9.45,
+    "mcap": 100.26568448,
+    "vol_ratio": 2.23,
+    "score": 7,
+    "ma_bull": false,
+    "fib_pos": "<0.382",
+    "macd_golden": false
+  }
+]
