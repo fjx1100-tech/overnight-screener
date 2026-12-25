@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "code": "603200",
+    "name": "上海洗霸",
+    "price": 46.32,
+    "change_pct": 4.96,
+    "turnover": 11.93,
+    "mcap": 81.28238371,
+    "vol_ratio": 1.78,
+    "score": 12,
+    "ma_bull": true,
+    "fib_pos": "0.382-0.5",
+    "macd_golden": true
+  },
+  {
+    "code": "000032",
+    "name": "深桑达Ａ",
+    "price": 11.24,
+    "change_pct": 4.36,
+    "turnover": 6.49,
+    "mcap": 136.58615456,
+    "vol_ratio": 1.78,
+    "score": 10,
+    "ma_bull": true,
+    "fib_pos": ">0.618",
+    "macd_golden": false
+  },
+  {
+    "code": "003010",
+    "name": "若羽臣",
+    "price": 27.14,
+    "change_pct": 4.34,
+    "turnover": 5.86,
+    "mcap": 84.42154179,
+    "vol_ratio": 1.23,
+    "score": 8,
+    "ma_bull": true,
+    "fib_pos": "<0.382",
+    "macd_golden": true
+  }
+]
